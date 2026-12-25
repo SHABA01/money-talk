@@ -1,5 +1,8 @@
 /* Money talk: reads naira amounts the way Nigerians say them.
- * Original developer: SHABA01 (https://github.com/SHABA01)
+ * Created by Philip Shaba at IdeaCodex Labs
+ * https://github.com/SHABA01/money-talk
+ * Copyright 2026 Philip Shaba, trading as IdeaCodex Labs. Licensed under Apache 2.0: keep this notice.
+ * SPDX-License-Identifier: Apache-2.0
  * English, Pidgin, Yoruba, Hausa and Igbo. No dependencies, no AI, no network.
  *
  *   MoneyTalk.parse("Rent is two-five", { about: "yearly rent" })

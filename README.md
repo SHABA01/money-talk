@@ -49,8 +49,8 @@ npm test
 
 ## Credit
 
-Money talk was created by [SHABA01](https://github.com/SHABA01).
+Created by Philip Shaba at IdeaCodex Labs.
 
 ## Licence
 
-Not chosen yet. Until a licence is added, all rights are reserved.
+[Apache 2.0](LICENSE). You can use, change and share Money talk for free, including in paid products. If you pass on the code, changed or not, keep the licence, the copyright line and the credit in [NOTICE](NOTICE).

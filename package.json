@@ -3,9 +3,14 @@
   "version": "0.2.0",
   "private": true,
   "description": "Reads naira amounts the way Nigerians say them",
-  "author": "SHABA01 (https://github.com/SHABA01)",
-  "license": "UNLICENSED",
+  "author": "Philip Shaba, IdeaCodex Labs (https://github.com/SHABA01)",
+  "license": "Apache-2.0",
   "main": "moneytalk.js",
-  "files": ["moneytalk.js"],
-  "scripts": { "test": "node test/phrases.js && node test/new.js" }
+  "files": [
+    "moneytalk.js",
+    "NOTICE"
+  ],
+  "scripts": {
+    "test": "node test/phrases.js && node test/new.js"
+  }
 }
