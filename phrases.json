@@ -1,0 +1,802 @@
+[
+{
+"lang": "English",
+"text": "It's two-five",
+"about": "Price of a plate of food",
+"amount": 2500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "Rent is two-five",
+"about": "Yearly rent for a flat",
+"amount": 2500000,
+"ask": true,
+"other": "₦250,000"
+},
+{
+"lang": "English",
+"text": "One-five last price",
+"about": "Bargaining for a T-shirt",
+"amount": 1500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "The car is one-five",
+"about": "Buying a used car",
+"amount": 1500000,
+"ask": true,
+"other": "₦15 million"
+},
+{
+"lang": "English",
+"text": "Three-two for the bag",
+"about": "Market handbag",
+"amount": 3200,
+"ask": true,
+"other": "₦32,000"
+},
+{
+"lang": "English",
+"text": "Send me 15k",
+"about": "Transfer request",
+"amount": 15000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "2.5k per one",
+"about": "Price for each item",
+"amount": 2500,
+"ask": false,
+"other": "A price each, not a total"
+},
+{
+"lang": "English",
+"text": "Make it 7k flat",
+"about": "Bargaining",
+"amount": 7000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "It's 1.2",
+"about": "Price of a phone",
+"amount": 1200000,
+"ask": true,
+"other": "₦1,200 or ₦120,000"
+},
+{
+"lang": "English",
+"text": "I paid 350 for it",
+"about": "A bag of cement or a laptop",
+"amount": 350000,
+"ask": true,
+"other": "₦350"
+},
+{
+"lang": "English",
+"text": "Budget is 3m",
+"about": "Event budget",
+"amount": 3000000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "3.5 mil for the land",
+"about": "Land price",
+"amount": 3500000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "Half a million",
+"about": "Loan request",
+"amount": 500000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "One and a half million",
+"about": "Salary advance",
+"amount": 1500000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "Two hundred and fifty thousand",
+"about": "School fees",
+"amount": 250000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "Two fifty",
+"about": "Bus fare",
+"amount": 250,
+"ask": true,
+"other": "₦250,000"
+},
+{
+"lang": "English",
+"text": "Fifteen hundred",
+"about": "Lunch",
+"amount": 1500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "Between 10 and 12k",
+"about": "Delivery quote",
+"amount": null,
+"ask": true,
+"other": "A range: ₦10,000 to ₦12,000"
+},
+{
+"lang": "English",
+"text": "Twenty-something thousand",
+"about": "Rough estimate",
+"amount": null,
+"ask": true,
+"other": "Anything from ₦21,000 to ₦29,000"
+},
+{
+"lang": "English",
+"text": "5k each, three of them",
+"about": "Buying three shirts",
+"amount": 15000,
+"ask": false,
+"other": "₦5,000 each"
+},
+{
+"lang": "English",
+"text": "Give me 2k change from 5k",
+"about": "Paying in cash",
+"amount": 2000,
+"ask": true,
+"other": "Payment ₦5,000, change ₦2,000"
+},
+{
+"lang": "English",
+"text": "Add 500 to the 4k",
+"about": "Changing an offer",
+"amount": 4500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "Remove 1k from it, it was 8k",
+"about": "Discount",
+"amount": 7000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "Urgent 2k",
+"about": "Asking a friend for money",
+"amount": 2000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "One point five",
+"about": "Contract price",
+"amount": 1500000,
+"ask": true,
+"other": "₦1,500 or ₦1.5 billion"
+},
+{
+"lang": "English",
+"text": "10 bags",
+"about": "Transfer request",
+"amount": 10000,
+"ask": true,
+"other": "Ten bags of goods"
+},
+{
+"lang": "English",
+"text": "Pay half now, total is 60k",
+"about": "Deposit for work",
+"amount": 30000,
+"ask": false,
+"other": "Total ₦60,000"
+},
+{
+"lang": "English",
+"text": "A hundred K",
+"about": "Repair cost",
+"amount": 100000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "English",
+"text": "Seven-fifty",
+"about": "Bottle of drink",
+"amount": 750,
+"ask": true,
+"other": "₦750,000"
+},
+{
+"lang": "English",
+"text": "Thirty, not thirteen thousand",
+"about": "Correcting a misheard price",
+"amount": 30000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "Na two-five",
+"about": "Price of rice and stew",
+"amount": 2500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "E be one-five",
+"about": "Asking for a price",
+"amount": 1500,
+"ask": true,
+"other": "₦1.5 million for a big item"
+},
+{
+"lang": "Pidgin",
+"text": "Abeg send me 5k",
+"about": "Transfer request",
+"amount": 5000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "Last price na three-five",
+"about": "Bargaining",
+"amount": 3500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "Oga pay four-five",
+"about": "Taxi or bike fare",
+"amount": 4500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "Na 2k I get",
+"about": "Buyer states a budget",
+"amount": 2000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "Make you add 500",
+"about": "Bargaining up",
+"amount": 500,
+"ask": false,
+"other": "An increase, not the total"
+},
+{
+"lang": "Pidgin",
+"text": "Comot 1k for the price",
+"about": "Asking for a discount",
+"amount": 1000,
+"ask": false,
+"other": "A reduction, not the total"
+},
+{
+"lang": "Pidgin",
+"text": "Two-two thousand",
+"about": "Price for each item",
+"amount": 2000,
+"ask": true,
+"other": "₦2,200, or ₦2,000 each"
+},
+{
+"lang": "Pidgin",
+"text": "Five-five hundred",
+"about": "Sachets sold singly",
+"amount": 500,
+"ask": true,
+"other": "₦5,500, or ₦500 each"
+},
+{
+"lang": "Pidgin",
+"text": "Workmanship na fifteen thousand",
+"about": "Plumber's quote",
+"amount": 15000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "E reach like ten k",
+"about": "Rough estimate",
+"amount": 10000,
+"ask": true,
+"other": "About ₦10,000"
+},
+{
+"lang": "Pidgin",
+"text": "Give am 3k five hundred",
+"about": "Paying a worker",
+"amount": 3500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "The thing cost pass 20k",
+"about": "Complaint about price",
+"amount": null,
+"ask": true,
+"other": "More than ₦20,000"
+},
+{
+"lang": "Pidgin",
+"text": "E no reach 10k",
+"about": "Saying something is cheap",
+"amount": null,
+"ask": true,
+"other": "Less than ₦10,000"
+},
+{
+"lang": "Pidgin",
+"text": "Na one million naira cash",
+"about": "Buying goods in bulk",
+"amount": 1000000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "Bring one-one k",
+"about": "Collecting a contribution from each person",
+"amount": 1000,
+"ask": true,
+"other": "₦1,100, or ₦1,000 each"
+},
+{
+"lang": "Pidgin",
+"text": "I don pay half, e remain 7k",
+"about": "Debt balance",
+"amount": 7000,
+"ask": false,
+"other": "₦7,000 still owed"
+},
+{
+"lang": "Pidgin",
+"text": "Three for one thousand",
+"about": "Fruit seller",
+"amount": 1000,
+"ask": false,
+"other": "₦1,000 for all three"
+},
+{
+"lang": "Pidgin",
+"text": "Na wazo",
+"about": "Small tip or bus fare",
+"amount": 50,
+"ask": true,
+"other": "May not be known everywhere"
+},
+{
+"lang": "Pidgin",
+"text": "Give me muri",
+"about": "Bus fare",
+"amount": 20,
+"ask": true,
+"other": "May not be known everywhere"
+},
+{
+"lang": "Pidgin",
+"text": "Dem collect two naira from am",
+"about": "Slang for a bribe or fee",
+"amount": 2000,
+"ask": true,
+"other": "₦2"
+},
+{
+"lang": "Pidgin",
+"text": "Na two hundred k complete",
+"about": "Laptop price",
+"amount": 200000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Pidgin",
+"text": "One-five no be fifteen",
+"about": "Correcting a misheard price",
+"amount": 1500,
+"ask": false,
+"other": "Not ₦15,000"
+},
+{
+"lang": "Pidgin",
+"text": "E dey go for eight-eight",
+"about": "Price for each item",
+"amount": 8000,
+"ask": true,
+"other": "₦8,800 or ₦800 each"
+},
+{
+"lang": "Yoruba",
+"text": "Àádọ́ta náírà",
+"about": "Small item",
+"amount": 50,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Igba náírà",
+"about": "Bus fare",
+"amount": 200,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Ẹ̀ẹ́dẹ́gbẹ̀ta náírà",
+"about": "Snack",
+"amount": 500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Ẹgbẹ̀rún kan",
+"about": "Asking for a price",
+"amount": 1000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Egbèje náírà",
+"about": "Older counting style",
+"amount": 1400,
+"ask": true,
+"other": "Younger speakers may not use it"
+},
+{
+"lang": "Yoruba",
+"text": "Ẹgbẹ̀rún kan ààbọ̀",
+"about": "Cooked food",
+"amount": 1500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Ẹgbẹ̀rún méjì ààbọ̀",
+"about": "Market price",
+"amount": 2500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Ẹgbẹ̀rún méjì méjì",
+"about": "Price for each item",
+"amount": 2000,
+"ask": false,
+"other": "₦2,000 each"
+},
+{
+"lang": "Yoruba",
+"text": "Ẹgbẹ̀rún márùn-ún",
+"about": "Transfer request",
+"amount": 5000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Ẹgbẹ̀rún mẹ́wàá",
+"about": "Repair cost",
+"amount": 10000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Ẹgbẹ̀rún lọ́nà ogún",
+"about": "School books",
+"amount": 20000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Ẹgbẹ̀rún lọ́nà ọgọ́rùn-ún",
+"about": "Rent payment",
+"amount": 100000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Mílíọ̀nù kan ààbọ̀",
+"about": "Land price",
+"amount": 1500000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Yoruba",
+"text": "Two-five ni",
+"about": "Yoruba mixed with English",
+"amount": 2500,
+"ask": true,
+"other": "₦2.5 million for a big item"
+},
+{
+"lang": "Yoruba",
+"text": "Fún mi ní 3k",
+"about": "Yoruba mixed with English",
+"amount": 3000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Naira hamsin",
+"about": "Small item",
+"amount": 50,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Naira ɗari biyu",
+"about": "Bus fare",
+"amount": 200,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Naira ɗari biyar",
+"about": "Snack",
+"amount": 500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Dubu ɗaya",
+"about": "Asking for a price",
+"amount": 1000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Dubu ɗaya da ɗari biyar",
+"about": "Cooked food",
+"amount": 1500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Dubu biyu da rabi",
+"about": "Market price",
+"amount": 2500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Dubu uku uku",
+"about": "Price for each item",
+"amount": 3000,
+"ask": false,
+"other": "₦3,000 each"
+},
+{
+"lang": "Hausa",
+"text": "Naira dubu goma",
+"about": "Transfer request",
+"amount": 10000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Naira dubu goma sha biyar",
+"about": "Registration fee",
+"amount": 15000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Dubu ashirin da biyar",
+"about": "Repair cost",
+"amount": 25000,
+"ask": true,
+"other": "₦20,005"
+},
+{
+"lang": "Hausa",
+"text": "Dubu ɗari",
+"about": "Rent payment",
+"amount": 100000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Dubu ɗari biyu da hamsin",
+"about": "School fees",
+"amount": 250000,
+"ask": true,
+"other": "₦200,050"
+},
+{
+"lang": "Hausa",
+"text": "Miliyan ɗaya da rabi",
+"about": "Land price",
+"amount": 1500000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Hausa",
+"text": "Jaka biyar",
+"about": "Older counting style",
+"amount": 1000,
+"ask": true,
+"other": "Depends on what one jaka means locally"
+},
+{
+"lang": "Hausa",
+"text": "Two-five ne",
+"about": "Hausa mixed with English",
+"amount": 2500,
+"ask": true,
+"other": "₦2.5 million for a big item"
+},
+{
+"lang": "Igbo",
+"text": "Naịra iri ise",
+"about": "Small item",
+"amount": 50,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Narị abụọ",
+"about": "Bus fare",
+"amount": 200,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Narị ise",
+"about": "Snack",
+"amount": 500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Otu puku",
+"about": "Asking for a price",
+"amount": 1000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Puku na narị ise",
+"about": "Cooked food",
+"amount": 1500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Puku abụọ na narị ise",
+"about": "Market price",
+"amount": 2500,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Puku abụọ abụọ",
+"about": "Price for each item",
+"amount": 2000,
+"ask": false,
+"other": "₦2,000 each"
+},
+{
+"lang": "Igbo",
+"text": "Puku ise",
+"about": "Transfer request",
+"amount": 5000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Puku iri",
+"about": "Repair cost",
+"amount": 10000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Puku iri na ise",
+"about": "Registration fee",
+"amount": 15000,
+"ask": true,
+"other": "₦10,005"
+},
+{
+"lang": "Igbo",
+"text": "Puku iri abụọ",
+"about": "School books",
+"amount": 20000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Otu narị puku",
+"about": "Rent payment",
+"amount": 100000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "Otu nde na ọkara",
+"about": "Land price",
+"amount": 1500000,
+"ask": false,
+"other": ""
+},
+{
+"lang": "Igbo",
+"text": "O bụ two-five",
+"about": "Igbo mixed with English",
+"amount": 2500,
+"ask": true,
+"other": "₦2.5 million for a big item"
+},
+{
+"lang": "Igbo",
+"text": "Nye m 3k",
+"about": "Igbo mixed with English",
+"amount": 3000,
+"ask": false,
+"other": ""
+}
+]
