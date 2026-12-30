@@ -1,56 +1,96 @@
-# Money talk
+# Money Talk
 
-Reads naira amounts the way Nigerians say them, in English, Pidgin, Yoruba, Hausa and Igbo. When a phrase is unclear, it gives you the question to ask instead of guessing.
+Money Talk helps apps understand naira amounts the way Nigerians say them, in English, Pidgin, Yoruba, Hausa and Igbo.
 
-It's one JavaScript file with no dependencies. It uses no AI and sends nothing over the internet.
+A trader says "two-five" and means ₦2,500. A landlord says "two-five" and means ₦2,500,000. Chat and voice apps often get this wrong. Money Talk works out the amount, and when a phrase is unclear, it gives the app a question to ask instead of guessing.
 
-> **Early version.** Most test phrases were drafted by an AI and haven't been checked by native speakers. Always confirm an amount before you move money.
+| Someone says | Money Talk reads |
+|---|---|
+| "ten two fifty" | ₦10,250 |
+| "Abeg send me 5k" | ₦5,000 |
+| "Ẹgbẹ̀rún méjì ààbọ̀" (Yoruba) | ₦2,500 |
+| "Dubu biyu da rabi" (Hausa) | ₦2,500 |
+| "Puku abụọ na narị ise" (Igbo) | ₦2,500 |
+| "Rent is two-five" | Asks: "Do you mean ₦2,500,000 or ₦2,500?" |
 
-## Use it
+It could be useful in chatbots, voice assistants, and payment, invoice or bookkeeping apps.
 
-```js
-const { parse } = require("./moneytalk.js");
+## Where the project is now
 
-parse("ten two fifty").amount;                          // 10250
-parse("Na two-five", { about: "plate of food" }).amount; // 2500
-parse("puku abụọ na narị ise").amount;                  // 2500
+**Early version (0.2).** It works and you can try it, but don't rely on it for real payments yet.
 
-const r = parse("twenty two fifty");
-r.amount;   // 20250
-r.ask;      // true
-r.question; // "Do you mean ₦20,250 or ₦22,050 or ₦2,250?"
+- **Done:** a working JavaScript version covering all five languages.
+- **Happening now:** native speakers are being asked to check the first 100 phrases. An AI drafted most of them, so some may be wrong.
+- **Next:** correct the phrases where native speakers agree, then publish it on npm, where JavaScript developers get their packages.
+
+## Help us get it right
+
+You don't need to be a developer. If you speak Nigerian English, Pidgin, Yoruba, Hausa or Igbo, [check some phrases in this short form](https://docs.google.com/forms/d/e/1FAIpQLSf3L88ABwyI51cvTWtBEf1qBiWZdYiUlOt0ACDX3yKL-aVm5w/viewform). It doesn't ask for your name, phone number or email. One answer never changes a phrase by itself. We look for several people who agree.
+
+If you use GitHub, you can also [report a wrong amount or suggest a phrase](https://github.com/SHABA01/money-talk/issues). Tell us the phrase, the language, and the amount you would expect.
+
+## Use it in your app
+
+Money Talk is one JavaScript file. It needs no other packages, uses no AI and sends nothing over the internet.
+
+Install it from GitHub:
+
+```
+npm install github:SHABA01/money-talk
 ```
 
-In a browser, load `moneytalk.js` with a script tag and call `MoneyTalk.parse(...)`.
+Then give it what the person said:
 
-### Options
+```js
+const { parse } = require("money-talk");
+
+const result = parse("twenty two fifty");
+
+if (result.ask) {
+  console.log(result.question); // "Do you mean ₦20,250 or ₦22,050 or ₦2,250?"
+} else if (result.found) {
+  console.log(result.amount);
+} else {
+  console.log("No amount found");
+}
+```
+
+For a web page, download `moneytalk.js`, load it with a script tag and call `MoneyTalk.parse(...)`.
+
+**Always show the person the amount and let them confirm it before any money moves.**
+
+### Tell it what the talk is about
+
+The same words can mean different amounts, so a little context helps:
+
+```js
+parse("Na two-five", { about: "plate of food" }).amount; // 2500
+```
 
 | Option | What it does |
 |---|---|
-| `about` | A few words on what the talk is about, such as "yearly rent". Helps choose between ₦2,500 and ₦2,500,000. |
-| `typical` | A usual price range, such as `[500, 20000]`, used instead of `about`. |
+| `about` | A few words on the subject, such as "yearly rent" |
+| `typical` | A usual price range in naira, such as `[500, 20000]`, used instead of `about` |
 
-### Result
+### What you get back
 
 | Field | Meaning |
 |---|---|
+| `found` | Whether there was an amount in the text |
 | `amount` | The amount in naira, or `null` when there isn't a single one |
-| `ask` | When `true`, show `question` to the person before acting |
-| `options` | The amounts it could be, most likely first |
+| `ask` | When `true`, show `question` to the person before doing anything |
+| `question` | The question to show |
+| `options` | The amounts it could be, most likely first. It can be empty. |
 | `kind` | `exact`, `range`, `atLeast`, `atMost`, `increase`, `reduction`, `balance`, `change`, `several` or `none` |
 
-## Test it
+### Run the tests
 
-```
-npm test
-```
+Download the repo, then run `npm test`.
 
-`index.html` is a page for trying phrases. Serve the folder with any local web server and open it.
+## Who is behind it
 
-## Credit
-
-Created by Philip Shaba at IdeaCodex Labs.
+Money Talk was created by Philip Shaba at IdeaCodex Labs, who leads the project. The phrases are being checked by volunteers, who stay anonymous because the form doesn't ask for names.
 
 ## Licence
 
-[Apache 2.0](LICENSE). You can use, change and share Money talk for free, including in paid products. If you pass on the code, changed or not, keep the licence, the copyright line and the credit in [NOTICE](NOTICE).
+Free to use, change and share, including in paid products, under [Apache 2.0](LICENSE). If you pass on the code, changed or not, keep the licence, the copyright line and the credit in [NOTICE](NOTICE).
