@@ -1,6 +1,6 @@
 # Money Talk
 
-Money Talk helps apps understand naira amounts the way Nigerians say them, in English, Pidgin, Yoruba, Hausa and Igbo.
+Money Talk helps apps understand naira amounts the way Nigerians say them. It reads Nigerian English, Pidgin, Yoruba, Hausa and Igbo so far, and we want to add every other Nigerian language people can teach us.
 
 A trader says "two-five" and means ₦2,500. A landlord says "two-five" and means ₦2,500,000. Chat and voice apps often get this wrong. Money Talk works out the amount, and when a phrase is unclear, it gives the app a question to ask instead of guessing.
 
@@ -13,19 +13,20 @@ A trader says "two-five" and means ₦2,500. A landlord says "two-five" and mean
 | "Puku abụọ na narị ise" (Igbo) | ₦2,500 |
 | "Rent is two-five" | Asks: "Do you mean ₦2,500,000 or ₦2,500?" |
 
-It could be useful in chatbots, voice assistants, and payment, invoice or bookkeeping apps.
+It could be useful in chat apps, keyboards, chatbots, voice assistants, and any app where people type or say orders, sales or expenses in their own words.
 
 ## Where the project is now
 
 **Early version (0.2).** It works and you can try it, but don't rely on it for real payments yet.
 
-- **Done:** a working JavaScript version covering all five languages.
+- **Done:** a working JavaScript version covering the first five languages.
 - **Happening now:** native speakers are being asked to check the first 100 phrases. An AI drafted most of them, so some may be wrong.
+- **Also open:** speakers of any other Nigerian language, such as Tiv, Edo, Ibibio, Kanuri, Ijaw, Nupe or Igala, can tell us how amounts are said in it.
 - **Next:** correct the phrases where native speakers agree, then publish it on npm, where JavaScript developers get their packages.
 
 ## Help us get it right
 
-You don't need to be a developer. If you speak Nigerian English, Pidgin, Yoruba, Hausa or Igbo, [check some phrases in this short form](https://docs.google.com/forms/d/e/1FAIpQLSf3L88ABwyI51cvTWtBEf1qBiWZdYiUlOt0ACDX3yKL-aVm5w/viewform). It doesn't ask for your name, phone number or email. One answer never changes a phrase by itself. We look for several people who agree.
+You don't need to be a developer. If you speak Nigerian English, Pidgin, Yoruba, Hausa, Igbo or any other Nigerian language, [check or add some phrases in this short form](https://docs.google.com/forms/d/e/1FAIpQLSf3L88ABwyI51cvTWtBEf1qBiWZdYiUlOt0ACDX3yKL-aVm5w/viewform). It doesn't ask for your name, phone number or email. One answer never changes a phrase by itself. We look for several people who agree.
 
 If you use GitHub, you can also [report a wrong amount or suggest a phrase](https://github.com/SHABA01/money-talk/issues). Tell us the phrase, the language, and the amount you would expect.
 
