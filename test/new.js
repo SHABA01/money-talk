@@ -18,6 +18,9 @@ const list = [
  ["ten two fifty", "", 10250], ["10 to 50", "", 10250], ["10 250", "", 10250], ["10 2 50", "", 10250], ["10-250", "", null, "any"], ["ten two", "", 10200], ["10 to", "", 10200], ["10 2", "", 10200], ["8k", "", 8000], ["8 K.", "", 8000], ["eight k", "", 8000], ["5.2", "", 5200], ["five point two", "", 5200], ["five two", "", 5200],
  ["one two fifty", "", 1250], ["from 10 to 15k", "", [10000, 15000]], ["I want to buy two", "", null, "any"], ["between 10 and 50k", "", [10000, 50000]], ["send 5k to Musa", "", 5000], ["15 to 10", "", 15210], ["10 to 12", "", [10000, 12000]],
  ["add five hundred to am", "", 500],
+ ["twenty seven five", "", 27500], ["twenty-seven-five", "", 27500], ["Market money na thirty two five", "", 32500], ["forty five two", "", 45200], ["ninety nine nine", "", 99900],
+ ["twenty seven five hundred", "", 27500], ["twenty seven five k", "", 27500], ["twenty seven k five hundred", "", 27500], ["twenty seven thousand five hundred", "", 27500],
+ ["twenty seven two fifty", "", 27250], ["twenty seven point five k", "", 27500], ["twenty seven point five million", "", 27500000],
 ];
 let ok = 0;
 for (const [t, about, want, kind] of list) {

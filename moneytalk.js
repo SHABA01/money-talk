@@ -102,7 +102,17 @@
     if (t.num !== null) return { v: t.num, i: i + 1, form: /\./.test(t.raw) ? "decimal" : "plain" };
     if (t.w === "a" && n && n.w === "hundred") return { v: 100, i: i + 2, form: "plain", hundred: true };
     if (isTens(t)) {
-      if (joined(n) && isUnit(n) && UNIT[n.w] < 10) return { v: TENS[t.w] + UNIT[n.w], i: i + 2, form: "plain" };
+      if (joined(n) && isUnit(n) && UNIT[n.w] < 10) {
+        const a = TENS[t.w] + UNIT[n.w], x = T[i + 2], y = T[i + 3];
+        if (joined(x) && isUnit(x) && UNIT[x.w] < 10 && !(joined(y) && (isUnit(y) || isTens(y) || y.num !== null || y.w === "point")))
+          return { v: a + UNIT[x.w] / 10, i: i + 3, form: "pair", a, b: UNIT[x.w] }; // twenty seven five
+        if (joined(x) && x.w === "point" && joined(y) && isUnit(y)) { // twenty seven point five
+          let j = i + 3, d = "";
+          while (joined(T[j]) && isUnit(T[j]) && UNIT[T[j].w] < 10) d += UNIT[T[j++].w];
+          if (d) return { v: +(a + "." + d), i: j, form: "decimal" };
+        }
+        return { v: a, i: i + 2, form: "plain" };
+      }
       return { v: TENS[t.w], i: i + 1, form: "plain", tens: true };
     }
     if (!isUnit(t)) return null;
@@ -136,6 +146,14 @@
     }
     if (t.w === "a" && T[i + 1] && scaleAt(T[i + 1]) && T[i + 1].w.length > 2) return { value: scaleAt(T[i + 1]), i: i + 2, strong: true };
     if (t.num !== null && /^0\d{6,}|^\d{12,}/.test(t.raw)) return null; // phone and account numbers
+    const [u, h, c] = [T[i + 1], T[i + 2], T[i + 3]];
+    if (isTens(t) && joined(u) && isUnit(u) && UNIT[u.w] < 10 && joined(h) && isUnit(h) && UNIT[h.w] < 10 && joined(c) && isTens(c)) { // twenty seven two fifty
+      const x = small(T, i + 3);
+      if (x.form === "plain" && !scaleAt(T[x.i])) {
+        const value = (TENS[t.w] + UNIT[u.w]) * K + UNIT[h.w] * 100 + x.v;
+        return { value, options: [value], i: x.i, strong: true, guess: true, why: "short form" };
+      }
+    }
     const sp = spoken(T, i);
     if (sp) return sp;
     let r = small(T, i);
